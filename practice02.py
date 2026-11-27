@@ -1,4 +1,4 @@
-# Get full name v
+# Get full name 
 full_name = input("Please enter your first and last name separated by a space: ")
 
 # 01.find(): get the index of the space character
